@@ -1,0 +1,156 @@
+:root {
+    /* colors */
+    --branco-principal: white;
+    --cinza-secundaria: #c0c0c0;
+    --azul-terciaria: #167bf7;
+    --preto-fundo: #00030C;
+
+    /* fonts */
+    --fonte-principal: 'inter';
+}
+
+* {
+    margin: 0;
+    padding: 0;
+} 
+
+body {
+    background-color: var(--preto-fundo);
+    color: var(--branco-principal);
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.apresentacao {
+    background-image: url("/img/Background.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    align-items: center;
+    text-align: center;
+}
+
+.apresentacao__conteudo {
+    margin: 0em 6em;
+}
+
+.apresentacao__texto {
+    font-size: 2.3rem;
+    font-weight: bold;
+}
+
+.apresentacao__imagem {
+    margin: 3em 0 2.5em 0;
+}
+
+.apresentacao__botao {
+    margin-bottom: 1em;
+    background-color: var(--azul-terciaria);
+    border-radius: 5px;
+    padding: 1em;
+    display: block;
+    text-decoration: none;
+    color: var(--branco-principal);
+}
+
+.apresentacao__botao2 {
+    background-color: transparent;
+    border: 2px solid var(--branco-principal);
+}
+
+.apresentacao__aviso {
+    color: var(--cinza-secundaria);
+    font-size: 0.75rem;
+}
+
+.secundario {
+    margin: 0 10em;
+    align-items: center;
+}
+
+.containers__imagens {
+    width: 80%;
+}
+
+.containers__titulos {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--branco-principal);
+    margin-bottom: 0.1em;
+}
+
+.containers__textos {
+    color: var(--cinza-secundaria);
+}
+
+.botao__terciario {
+    display: inline-block;
+    margin-top: 1em;
+}
+
+.container__descricao {
+    padding: 2em;
+}
+
+.dispositivos {
+    text-align: center;
+}
+
+.dispositivos__list {
+    margin: 5em 0 8em 0;
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.lista__item {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.rodape {
+    margin: 0 22em;
+    text-align: center;
+}
+
+.rodape__imagem {
+    margin-bottom: 2em;
+}
+
+.rodape__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 5em;
+}
+
+.lista__link {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+
+.item__lista {
+    text-decoration: none;
+    color: var(--branco-principal);
+}
+
+.item__lista:hover {
+    text-decoration: underline;
+}
+
+.item__lista:active {
+    color: purple;
+}
+
+.rodape__texto {
+    font-size: 0.875rem;
+    color: var(--cinza-secundaria);
+}
